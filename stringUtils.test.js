@@ -11,3 +11,11 @@ test("capitalize handles empty string", () => {
 test("reverse reverses a string", () => {
   expect(reverse("hello")).toBe("olleh");
 });
+
+test("isPalindrome detects a palindrome", () => {
+  expect(isPalindrome("A man a plan a canal Panama")).toBe(true);
+});
+
+test("isPalindrome rejects a non-palindrome", () => {
+  expect(isPalindrome("hello")).toBe(false);
+});
