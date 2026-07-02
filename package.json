@@ -1,0 +1,13 @@
+{
+  "name": "github-practice",
+  "version": "1.0.0",
+  "description": "A tiny string utilities library, used to practice the GitHub PR workflow.",
+  "main": "stringUtils.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
