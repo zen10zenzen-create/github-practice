@@ -6,7 +6,7 @@ A tiny string utilities library, used to practice the GitHub PR workflow.
 
 - `capitalize(str)` - capitalizes the first letter of a string.
 - `reverse(str)` - reverses a string.
-- `isPalindrome(str)` - checks wether a string is a palindrome, ignoring case and non-alphanumeric characters.
+- `isPalindrome(str)` - checks whether a string is a palindrome, ignoring case and non-alphanumeric characters.
 
 ## Usage
 
